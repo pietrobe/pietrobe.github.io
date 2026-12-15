@@ -1,3 +1,27 @@
+- title: "Supervised inversion of Stokes profiles in Hanle-Zeeman regime"
+  year: 2026
+  type: preprint
+  label: ML-inversion
+  image: 
+  description: 
+  authors: P. Benedusi et al
+  link_pre: 
+    url: https://arxiv.org/abs/2612.22531
+    display: In progress.
+  link_main:
+    url: 
+    display: 
+  bibtex: |
+      @misc{benedusi2026supervisedinversionstokesprofiles,
+        title={{Supervised inversion of Stokes profiles in Hanle-Zeeman regime}}, 
+        author={Pietro Benedusi and Melanie Tonarelli and Simone Riva and Gioele Janett and Fabio Riva and Luca Belluzzi},
+        year={2026},
+        eprint={2612.22531},
+        archivePrefix={arXiv},
+        primaryClass={astro-ph.SR},
+        url={https://arxiv.org/abs/2612.22531} 
+      }
+
 - title: "Multi-GPU Acceleration of Interface Problems in FEniCS, with Application to Cardiac Modeling"
   year: 2026
   type: preprint
